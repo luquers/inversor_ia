@@ -24,7 +24,7 @@
         "precio_compra": 56.41999816894531,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 62.130001068115234,
+        "ultimo_precio": 61.459999084472656,
         "maximo": 62.130001068115234
       },
       "HRMY": {
@@ -32,7 +32,7 @@
         "precio_compra": 32.59000015258789,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 35.5,
+        "ultimo_precio": 35.29999923706055,
         "maximo": 35.5
       },
       "COLL": {
@@ -40,7 +40,7 @@
         "precio_compra": 24.719999313354492,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 24.639999389648438,
+        "ultimo_precio": 24.510000228881836,
         "maximo": 25.0
       },
       "HRB": {
@@ -48,7 +48,7 @@
         "precio_compra": 46.02000045776367,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 47.150001525878906,
+        "ultimo_precio": 46.02000045776367,
         "maximo": 47.33000183105469
       },
       "SNDK": {
@@ -56,8 +56,8 @@
         "precio_compra": 79.23999786376953,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 73.61,
-        "maximo": 87.71
+        "ultimo_precio": 89.83000183105469,
+        "maximo": 89.83000183105469
       }
     },
     "operaciones": [
@@ -143,6 +143,11 @@
       "fecha": "2026-11-27",
       "cartera": 10060.25,
       "referencia": 10548.79
+    },
+    {
+      "fecha": "2026-11-30",
+      "cartera": 10135.31,
+      "referencia": 10615.41
     }
   ]
 }
