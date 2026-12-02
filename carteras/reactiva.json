@@ -25,14 +25,14 @@
   "referencia": "SPY",
   "precio_referencia_inicio": 690.4299926757812,
   "cartera": {
-    "efectivo": 1080.5850450134276,
+    "efectivo": 1538.36503616333,
     "posiciones": {
       "PTCT": {
         "acciones": 8,
         "precio_compra": 56.41999816894531,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 61.459999084472656,
+        "ultimo_precio": 60.75,
         "maximo": 62.86000061035156
       },
       "HRMY": {
@@ -40,7 +40,7 @@
         "precio_compra": 32.59000015258789,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 35.29999923706055,
+        "ultimo_precio": 35.369998931884766,
         "maximo": 35.5
       },
       "COLL": {
@@ -48,7 +48,7 @@
         "precio_compra": 24.719999313354492,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 24.510000228881836,
+        "ultimo_precio": 24.729999542236328,
         "maximo": 25.079999923706055
       },
       "HRB": {
@@ -56,23 +56,15 @@
         "precio_compra": 46.02000045776367,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 46.02000045776367,
+        "ultimo_precio": 45.2400016784668,
         "maximo": 47.33000183105469
-      },
-      "UPWK": {
-        "acciones": 58,
-        "precio_compra": 8.550000190734863,
-        "fecha_compra": "2026-11-20",
-        "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 7.840000152587891,
-        "maximo": 8.649999618530273
       },
       "PRDO": {
         "acciones": 18,
         "precio_compra": 27.469999313354492,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 27.760000228881836,
+        "ultimo_precio": 27.690000534057617,
         "maximo": 28.219999313354492
       },
       "DECK": {
@@ -80,7 +72,7 @@
         "precio_compra": 77.93000030517578,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 83.41999816894531,
+        "ultimo_precio": 81.66000366210938,
         "maximo": 86.94000244140625
       },
       "KBR": {
@@ -88,7 +80,7 @@
         "precio_compra": 31.459999084472656,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 34.189998626708984,
+        "ultimo_precio": 34.369998931884766,
         "maximo": 34.59000015258789
       },
       "RSI": {
@@ -96,15 +88,15 @@
         "precio_compra": 11.225000381469727,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 11.699999809265137,
-        "maximo": 11.720000267028809
+        "ultimo_precio": 11.800000190734863,
+        "maximo": 11.800000190734863
       },
       "YELP": {
         "acciones": 27,
         "precio_compra": 18.184999465942383,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 19.639999389648438,
+        "ultimo_precio": 19.610000610351562,
         "maximo": 20.049999237060547
       },
       "STRA": {
@@ -112,7 +104,7 @@
         "precio_compra": 50.70000076293945,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 50.790000915527344,
+        "ultimo_precio": 50.40999984741211,
         "maximo": 54.119998931884766
       },
       "ADBE": {
@@ -120,7 +112,7 @@
         "precio_compra": 217.7100067138672,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 226.42999267578125,
+        "ultimo_precio": 223.13999938964844,
         "maximo": 234.7899932861328
       },
       "GEN": {
@@ -128,7 +120,7 @@
         "precio_compra": 29.190000534057617,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 30.0,
+        "ultimo_precio": 30.450000762939453,
         "maximo": 30.469999313354492
       },
       "G": {
@@ -136,7 +128,7 @@
         "precio_compra": 41.5,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 45.2400016784668,
+        "ultimo_precio": 44.810001373291016,
         "maximo": 45.2400016784668
       },
       "KFY": {
@@ -144,7 +136,7 @@
         "precio_compra": 73.23999786376953,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 72.58999633789062,
+        "ultimo_precio": 71.02999877929688,
         "maximo": 75.27999877929688
       },
       "INVA": {
@@ -152,7 +144,7 @@
         "precio_compra": 18.40999984741211,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 18.559999465942383,
+        "ultimo_precio": 18.469999313354492,
         "maximo": 19.270000457763672
       },
       "BKE": {
@@ -160,7 +152,7 @@
         "precio_compra": 44.15999984741211,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 43.400001525878906,
+        "ultimo_precio": 42.95000076293945,
         "maximo": 45.380001068115234
       },
       "IDCC": {
@@ -168,7 +160,7 @@
         "precio_compra": 253.3699951171875,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 260.5799865722656,
+        "ultimo_precio": 260.3299865722656,
         "maximo": 264.0799865722656
       },
       "ADT": {
@@ -176,7 +168,7 @@
         "precio_compra": 9.869999885559082,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 9.899999618530273,
+        "ultimo_precio": 9.9399995803833,
         "maximo": 9.949999809265137
       }
     },
@@ -412,10 +404,23 @@
         "resultado_pct": -7.1,
         "motivo": "Stop móvil: cae un 16 % desde su máximo de 87.71",
         "explicacion": "Ha caído un 16 % desde el máximo que alcanzó en la cartera (87,71 $), y salta la protección (stop móvil): se vende para limitar pérdidas. Pierde un 7,1 % desde que se compró."
+      },
+      {
+        "fecha": "2026-12-02",
+        "tipo": "VENTA",
+        "ticker": "UPWK",
+        "acciones": 58,
+        "precio": 7.91,
+        "importe": 458.78,
+        "comision": 1.0,
+        "resultado_pct": -7.49,
+        "motivo": "Noticia grave y caída del 7 % en 5 sesiones: «Upwork securities fraud investigation continues after Q1 2026 miss»",
+        "explicacion": "Ha salido una noticia grave («Upwork securities fraud investigation continues after Q1 2026 miss») y la acción ya cae un 7 % en 5 sesiones: se vende por precaución. Pierde un 7,5 % desde que se compró."
       }
     ],
     "vetadas": {
-      "SNDK": "2026-12-27"
+      "SNDK": "2026-12-27",
+      "UPWK": "2027-01-01"
     }
   },
   "historial": [
