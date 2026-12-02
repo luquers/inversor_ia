@@ -2,7 +2,7 @@
   "nombre": "reactiva",
   "capital_inicial": 10000.0,
   "fecha_inicio": "2026-11-20",
-  "ultimo_rebalanceo": "2026-12-01",
+  "ultimo_rebalanceo": "2026-12-02",
   "reglas": {
     "num_posiciones": 20,
     "compras_por_tanda": 20,
@@ -25,14 +25,14 @@
   "referencia": "SPY",
   "precio_referencia_inicio": 690.4299926757812,
   "cartera": {
-    "efectivo": 1538.36503616333,
+    "efectivo": 567.7550241088866,
     "posiciones": {
       "PTCT": {
         "acciones": 8,
         "precio_compra": 56.41999816894531,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 60.75,
+        "ultimo_precio": 61.189998626708984,
         "maximo": 62.86000061035156
       },
       "HRMY": {
@@ -40,15 +40,15 @@
         "precio_compra": 32.59000015258789,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 35.369998931884766,
-        "maximo": 35.5
+        "ultimo_precio": 35.709999084472656,
+        "maximo": 35.709999084472656
       },
       "COLL": {
         "acciones": 20,
         "precio_compra": 24.719999313354492,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 24.729999542236328,
+        "ultimo_precio": 25.079999923706055,
         "maximo": 25.079999923706055
       },
       "HRB": {
@@ -56,7 +56,7 @@
         "precio_compra": 46.02000045776367,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 45.2400016784668,
+        "ultimo_precio": 44.66999816894531,
         "maximo": 47.33000183105469
       },
       "PRDO": {
@@ -64,7 +64,7 @@
         "precio_compra": 27.469999313354492,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 27.690000534057617,
+        "ultimo_precio": 27.905000686645508,
         "maximo": 28.219999313354492
       },
       "DECK": {
@@ -72,7 +72,7 @@
         "precio_compra": 77.93000030517578,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 81.66000366210938,
+        "ultimo_precio": 82.80000305175781,
         "maximo": 86.94000244140625
       },
       "KBR": {
@@ -80,15 +80,15 @@
         "precio_compra": 31.459999084472656,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 34.369998931884766,
-        "maximo": 34.59000015258789
+        "ultimo_precio": 35.619998931884766,
+        "maximo": 35.619998931884766
       },
       "RSI": {
         "acciones": 44,
         "precio_compra": 11.225000381469727,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 11.800000190734863,
+        "ultimo_precio": 11.149999618530273,
         "maximo": 11.800000190734863
       },
       "YELP": {
@@ -96,7 +96,7 @@
         "precio_compra": 18.184999465942383,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 19.610000610351562,
+        "ultimo_precio": 19.399999618530273,
         "maximo": 20.049999237060547
       },
       "STRA": {
@@ -104,7 +104,7 @@
         "precio_compra": 50.70000076293945,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 50.40999984741211,
+        "ultimo_precio": 51.224998474121094,
         "maximo": 54.119998931884766
       },
       "ADBE": {
@@ -112,7 +112,7 @@
         "precio_compra": 217.7100067138672,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 223.13999938964844,
+        "ultimo_precio": 221.89999389648438,
         "maximo": 234.7899932861328
       },
       "GEN": {
@@ -120,23 +120,23 @@
         "precio_compra": 29.190000534057617,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 30.450000762939453,
-        "maximo": 30.469999313354492
+        "ultimo_precio": 31.264999389648438,
+        "maximo": 31.264999389648438
       },
       "G": {
         "acciones": 12,
         "precio_compra": 41.5,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 44.810001373291016,
-        "maximo": 45.2400016784668
+        "ultimo_precio": 45.65999984741211,
+        "maximo": 45.65999984741211
       },
       "KFY": {
         "acciones": 6,
         "precio_compra": 73.23999786376953,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 71.02999877929688,
+        "ultimo_precio": 71.43000030517578,
         "maximo": 75.27999877929688
       },
       "INVA": {
@@ -144,7 +144,7 @@
         "precio_compra": 18.40999984741211,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 18.469999313354492,
+        "ultimo_precio": 18.850000381469727,
         "maximo": 19.270000457763672
       },
       "BKE": {
@@ -152,7 +152,7 @@
         "precio_compra": 44.15999984741211,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 42.95000076293945,
+        "ultimo_precio": 41.66999816894531,
         "maximo": 45.380001068115234
       },
       "IDCC": {
@@ -160,7 +160,7 @@
         "precio_compra": 253.3699951171875,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 260.3299865722656,
+        "ultimo_precio": 257.8900146484375,
         "maximo": 264.0799865722656
       },
       "ADT": {
@@ -168,8 +168,24 @@
         "precio_compra": 9.869999885559082,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 9.9399995803833,
+        "ultimo_precio": 9.930000305175781,
         "maximo": 9.949999809265137
+      },
+      "MD": {
+        "acciones": 17,
+        "precio_compra": 29.65999984741211,
+        "fecha_compra": "2026-12-02",
+        "inicio_periodo": "2026-12-02",
+        "ultimo_precio": 29.65999984741211,
+        "maximo": 29.65999984741211
+      },
+      "ACN": {
+        "acciones": 2,
+        "precio_compra": 232.19500732421875,
+        "fecha_compra": "2026-12-02",
+        "inicio_periodo": "2026-12-02",
+        "ultimo_precio": 232.19500732421875,
+        "maximo": 232.19500732421875
       }
     },
     "operaciones": [
@@ -416,6 +432,30 @@
         "resultado_pct": -7.49,
         "motivo": "Noticia grave y caída del 7 % en 5 sesiones: «Upwork securities fraud investigation continues after Q1 2026 miss»",
         "explicacion": "Ha salido una noticia grave («Upwork securities fraud investigation continues after Q1 2026 miss») y la acción ya cae un 7 % en 5 sesiones: se vende por precaución. Pierde un 7,5 % desde que se compró."
+      },
+      {
+        "fecha": "2026-12-02",
+        "tipo": "COMPRA",
+        "ticker": "MD",
+        "acciones": 17,
+        "precio": 29.66,
+        "importe": 504.22,
+        "comision": 1.0,
+        "resultado_pct": null,
+        "motivo": "Entra en el puesto 19 del ranking",
+        "explicacion": "Es la n.º 19 del ranking. Genera 9 $ de beneficio al año por cada 100 $ que vale la empresa, necesita muy poco capital para ganar ese dinero y su salud financiera es aceptable (6/9)."
+      },
+      {
+        "fecha": "2026-12-02",
+        "tipo": "COMPRA",
+        "ticker": "ACN",
+        "acciones": 2,
+        "precio": 232.195,
+        "importe": 464.39,
+        "comision": 1.0,
+        "resultado_pct": null,
+        "motivo": "Entra en el puesto 20 del ranking",
+        "explicacion": "Es la n.º 20 del ranking. Genera 8 $ de beneficio al año por cada 100 $ que vale la empresa, necesita muy poco capital para ganar ese dinero y su salud financiera es aceptable (6/9). Además, sus noticias la suben 5 puestos (fuerte subida en bolsa). Por la fórmula sola sería la n.º 25; con el ajuste queda en la 20."
       }
     ],
     "vetadas": {
@@ -453,6 +493,11 @@
       "fecha": "2026-11-30",
       "cartera": 10197.5,
       "referencia": 10615.41
+    },
+    {
+      "fecha": "2026-12-02",
+      "cartera": 10192.16,
+      "referencia": 10724.33
     }
   ]
 }
