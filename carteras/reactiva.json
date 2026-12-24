@@ -2,7 +2,7 @@
   "nombre": "reactiva",
   "capital_inicial": 10000.0,
   "fecha_inicio": "2026-11-20",
-  "ultimo_rebalanceo": "2026-12-22",
+  "ultimo_rebalanceo": "2026-12-24",
   "reglas": {
     "num_posiciones": 20,
     "compras_por_tanda": 20,
@@ -56,7 +56,7 @@
         "precio_compra": 46.02000045776367,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 46.70500183105469,
+        "ultimo_precio": 48.47999954223633,
         "maximo": 51.939998626708984
       },
       "PRDO": {
@@ -64,7 +64,7 @@
         "precio_compra": 27.469999313354492,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 27.989999771118164,
+        "ultimo_precio": 27.950000762939453,
         "maximo": 28.299999237060547
       },
       "KBR": {
@@ -72,7 +72,7 @@
         "precio_compra": 31.459999084472656,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 37.92499923706055,
+        "ultimo_precio": 35.84000015258789,
         "maximo": 37.970001220703125
       },
       "RSI": {
@@ -96,7 +96,7 @@
         "precio_compra": 50.70000076293945,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 51.98500061035156,
+        "ultimo_precio": 50.66999816894531,
         "maximo": 54.119998931884766
       },
       "GEN": {
@@ -104,7 +104,7 @@
         "precio_compra": 29.190000534057617,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 32.47999954223633,
+        "ultimo_precio": 32.22999954223633,
         "maximo": 32.810001373291016
       },
       "G": {
@@ -112,7 +112,7 @@
         "precio_compra": 41.5,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 42.97119903564453,
+        "ultimo_precio": 43.16999816894531,
         "maximo": 46.290000915527344
       },
       "KFY": {
@@ -120,7 +120,7 @@
         "precio_compra": 73.23999786376953,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 68.12000274658203,
+        "ultimo_precio": 67.4000015258789,
         "maximo": 75.27999877929688
       },
       "INVA": {
@@ -128,7 +128,7 @@
         "precio_compra": 18.40999984741211,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 18.46500015258789,
+        "ultimo_precio": 18.56999969482422,
         "maximo": 19.34000015258789
       },
       "IDCC": {
@@ -136,7 +136,7 @@
         "precio_compra": 253.3699951171875,
         "fecha_compra": "2026-11-20",
         "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 269.3900146484375,
+        "ultimo_precio": 265.0799865722656,
         "maximo": 274.0
       },
       "ADT": {
@@ -152,7 +152,7 @@
         "precio_compra": 29.65999984741211,
         "fecha_compra": "2026-12-02",
         "inicio_periodo": "2026-12-02",
-        "ultimo_precio": 28.5,
+        "ultimo_precio": 28.309999465942383,
         "maximo": 30.579999923706055
       }
     },
@@ -573,6 +573,11 @@
       "fecha": "2026-12-21",
       "cartera": 10183.03,
       "referencia": 10594.56
+    },
+    {
+      "fecha": "2026-12-23",
+      "cartera": 10158.44,
+      "referencia": 10637.43
     }
   ]
 }
