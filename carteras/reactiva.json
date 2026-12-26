@@ -2,7 +2,7 @@
   "nombre": "reactiva",
   "capital_inicial": 10000.0,
   "fecha_inicio": "2026-11-20",
-  "ultimo_rebalanceo": "2026-12-25",
+  "ultimo_rebalanceo": "2026-12-26",
   "reglas": {
     "num_posiciones": 20,
     "compras_por_tanda": 20,
@@ -25,7 +25,7 @@
   "referencia": "SPY",
   "precio_referencia_inicio": 690.4299926757812,
   "cartera": {
-    "efectivo": 2254.8350183105467,
+    "efectivo": 2753.8350183105467,
     "posiciones": {
       "PTCT": {
         "acciones": 8,
@@ -138,14 +138,6 @@
         "inicio_periodo": "2026-11-20",
         "ultimo_precio": 264.55999755859375,
         "maximo": 274.0
-      },
-      "ADT": {
-        "acciones": 50,
-        "precio_compra": 9.869999885559082,
-        "fecha_compra": "2026-11-20",
-        "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 10.0,
-        "maximo": 10.0
       },
       "MD": {
         "acciones": 17,
@@ -472,6 +464,18 @@
         "resultado_pct": -12.91,
         "motivo": "Stop móvil: cae un 15 % desde su máximo de 45.38",
         "explicacion": "Ha caído un 15 % desde el máximo que alcanzó en la cartera (45,38 $), y salta la protección (stop móvil): se vende para limitar pérdidas. Pierde un 12,9 % desde que se compró."
+      },
+      {
+        "fecha": "2026-12-26",
+        "tipo": "VENTA",
+        "ticker": "ADT",
+        "acciones": 50,
+        "precio": 10.0,
+        "importe": 500.0,
+        "comision": 1.0,
+        "resultado_pct": 1.32,
+        "motivo": "Ya no pasa el filtro (F-Score o datos incompletos)",
+        "explicacion": "Su salud financiera ha empeorado o faltan cuentas recientes, así que se vende por precaución. Gana un 1,3 % desde que se compró."
       }
     ],
     "vetadas": {
@@ -581,7 +585,7 @@
     },
     {
       "fecha": "2026-12-24",
-      "cartera": 10179.59,
+      "cartera": 10178.59,
       "referencia": 10721.29
     }
   ]
