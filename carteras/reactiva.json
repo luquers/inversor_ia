@@ -2,7 +2,7 @@
   "nombre": "reactiva",
   "capital_inicial": 10000.0,
   "fecha_inicio": "2026-11-20",
-  "ultimo_rebalanceo": "2027-01-01",
+  "ultimo_rebalanceo": "2027-01-02",
   "reglas": {
     "num_posiciones": 20,
     "compras_por_tanda": 20,
@@ -25,7 +25,7 @@
   "referencia": "SPY",
   "precio_referencia_inicio": 690.4299926757812,
   "cartera": {
-    "efectivo": 1814.8350202178954,
+    "efectivo": 2370.1850225067137,
     "posiciones": {
       "PTCT": {
         "acciones": 8,
@@ -66,14 +66,6 @@
         "inicio_periodo": "2026-11-20",
         "ultimo_precio": 27.700000762939453,
         "maximo": 28.399999618530273
-      },
-      "KBR": {
-        "acciones": 15,
-        "precio_compra": 31.459999084472656,
-        "fecha_compra": "2026-11-20",
-        "inicio_periodo": "2026-11-20",
-        "ultimo_precio": 37.09000015258789,
-        "maximo": 37.970001220703125
       },
       "RSI": {
         "acciones": 44,
@@ -516,10 +508,21 @@
         "resultado_pct": null,
         "motivo": "Entra en el puesto 15 del ranking",
         "explicacion": "Es la n.º 15 del ranking. Genera 9 $ de beneficio al año por cada 100 $ que vale la empresa, necesita muy poco capital para ganar ese dinero y su salud financiera es buena (7/9). Además, sus noticias la suben 5 puestos (marca su precio más alto del último año). Por la fórmula sola sería la n.º 19; con el ajuste queda en la 14."
+      },
+      {
+        "fecha": "2027-01-02",
+        "tipo": "VENTA",
+        "ticker": "KBR",
+        "acciones": 15,
+        "precio": 37.09,
+        "importe": 556.35,
+        "comision": 1.0,
+        "resultado_pct": 17.9,
+        "motivo": "Ya no pasa el filtro (F-Score o datos incompletos)",
+        "explicacion": "Su salud financiera ha empeorado o faltan cuentas recientes, así que se vende por precaución. Gana un 17,9 % desde que se compró."
       }
     ],
     "vetadas": {
-      "UPWK": "2027-01-01",
       "DECK": "2027-01-14",
       "ADBE": "2027-01-14",
       "ACN": "2027-01-16",
@@ -644,7 +647,7 @@
     },
     {
       "fecha": "2026-12-31",
-      "cartera": 10058.75,
+      "cartera": 10057.75,
       "referencia": 10477.67
     }
   ]
